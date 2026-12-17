@@ -1,6 +1,6 @@
 # MyFavoriteAlbums Documentation
 
-MyFavoriteAlbums is a web app written in R with Shiny. It turns a CSV file of yearly album rankings into tables and charts you can filter and compare. You can try the live app at <https://cholstro.shinyapps.io/shiny-music/>, and the source code is at [github.com/UW-Example-Student/MyFavoriteAlbums](https://github.com/UW-Example-Student/MyFavoriteAlbums).
+MyFavoriteAlbums is a web app written in R with Shiny. It turns a CSV file of yearly album rankings into tables and charts you can filter and compare. You can try the live app at <https://cholstro.shinyapps.io/shiny-music/>.
 
 This documentation has two audiences:
 
